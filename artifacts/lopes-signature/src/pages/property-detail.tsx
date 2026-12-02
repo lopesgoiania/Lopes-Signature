@@ -309,8 +309,7 @@ export default function PropertyDetailPage({
               <p className="mb-4 text-sm text-muted-foreground">
                 Conheça este imóvel em uma visita reservada.
               </p>
-              <form
-                id="agendar"
+              <div id="agendar"><form id="form_contato"
                 onSubmit={submitLead}
                 className="space-y-3"
                 data-testid="form-property-lead"
@@ -366,7 +365,7 @@ export default function PropertyDetailPage({
                     Não foi possível enviar. Tente novamente.
                   </p>
                 )}
-              </form>
+              </form></div>
             </div>
           </aside>
         </section>

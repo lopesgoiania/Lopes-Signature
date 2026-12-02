@@ -25,7 +25,7 @@ tabs.forEach((tab,i)=>{
  tab.addEventListener('keydown',event=>{let next;if(event.key==='ArrowRight')next=(i+1)%tabs.length;if(event.key==='ArrowLeft')next=(i-1+tabs.length)%tabs.length;if(event.key==='Home')next=0;if(event.key==='End')next=tabs.length-1;if(next!==undefined){event.preventDefault();choose(tabs[next].dataset.plan);tabs[next].focus()}});
 });
 document.getElementById('plan-cta').addEventListener('click',event=>{document.getElementById('interest').value=event.currentTarget.dataset.plan||'house3'});
-const form=document.getElementById('lead-form');
+const form=document.getElementById('form_contato');
 const phone=document.getElementById('phone');
 const email=document.getElementById('email');
 const phoneE164=document.getElementById('phone-e164');

@@ -2,7 +2,7 @@ import { bindCampaignForm } from '../lead-submit.mjs';
 import { lookupVisitorCountry } from '../visitor-country.mjs';
 import intlTelInput from './vendor/intl-tel-input/intlTelInput.mjs';
 import uiTranslations from './vendor/intl-tel-input/pt.mjs';
-const form = document.getElementById('lead-form');
+const form = document.getElementById('form_contato');
 const phone = document.getElementById('phone');
 const error = document.getElementById('phone-error');
 const normalized = document.getElementById('phone-e164');

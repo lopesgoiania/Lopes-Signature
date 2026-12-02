@@ -59,11 +59,11 @@ em{color:var(--orange);font-style:normal}
 .location-photo{position:relative}
 .text-link{display:inline-block;color:var(--orange);margin-top:15px;font-weight:800}
 .contact .lopes{margin-bottom:22px}
-#lead-form{background:var(--panel);border:1px solid var(--line);padding:clamp(18px,3.2vw,40px)}
+#form_contato{background:var(--panel);border:1px solid var(--line);padding:clamp(18px,3.2vw,40px)}
 label{display:block;margin:14px 0 5px;font-weight:800;font-size:.9rem}
 input,select{background:var(--ink);color:var(--white);border:1px solid #84756c;padding:10px 12px;min-height:46px;width:100%;border-radius:0}
 input::placeholder{color:var(--muted)}
-#lead-form .button{margin-top:18px}
+#form_contato .button{margin-top:18px}
 #form-status:empty{display:none}
 footer{padding:18px var(--gutter);border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:18px;font-size:.8rem;color:var(--muted)}
 dialog{width:min(94vw,1200px);max-height:92dvh;padding:0;border:1px solid var(--line);background:var(--panel);color:var(--white)}
@@ -116,8 +116,8 @@ address{font-style:normal;color:var(--muted);margin-top:22px}
 .faq details:first-child{padding-top:0}
 .faq summary{cursor:pointer;font-weight:600}
 .faq p{color:var(--muted);margin-top:12px;font-size:.95rem}
-#lead-form{min-width:0}
-#lead-form h3{font-size:1.5rem}
+#form_contato{min-width:0}
+#form_contato h3{font-size:1.5rem}
 #preview-note{font-size:.85rem}
 #phone-hint{font-size:.8rem}
 .field-error{font-size:.85rem;color:#ffb795}

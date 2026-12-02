@@ -33,7 +33,7 @@ if('IntersectionObserver' in window) new IntersectionObserver(entries=>{mobileCT
 
 // Phone metadata and flag sprites are served locally (intl-tel-input 29.5.11).
 // Only the IP country lookup leaves this origin; it receives no form values.
-const form = document.getElementById('lead-form');
+const form = document.getElementById('form_contato');
 const phone = document.getElementById('phone');
 const phoneError = document.getElementById('phone-error');
 const phoneE164 = document.getElementById('phone-e164');

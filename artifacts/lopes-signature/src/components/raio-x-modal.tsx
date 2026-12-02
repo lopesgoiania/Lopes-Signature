@@ -104,7 +104,7 @@ export function RaioXModal({ property, onClose }: RaioXModalProps) {
               )}
               
               {showLeadForm ? (
-                <form
+                <form id="form_raio_x"
                   onSubmit={(e) => {
                     e.preventDefault();
                     const form = new FormData(e.currentTarget);

@@ -39,7 +39,7 @@ export function buildLeadPayload(form, telephone) {
 }
 
 export function initialiseLeadForm() {
-  const form = document.getElementById('lead-form');
+  const form = document.getElementById('form_contato');
   const phone = document.getElementById('phone');
   const status = document.getElementById('form-status');
   const submit = form.querySelector('button[type=submit]');

@@ -44,7 +44,7 @@ planZoom.addEventListener('click', (event) => {
 byId('zoom-close').addEventListener('click', () => dialog.close());
 dialog.addEventListener('close', () => planZoom.focus());
 
-const form = byId('lead-form');
+const form = byId('form_contato');
 const phone = byId('phone');
 const status = byId('form-status');
 const phoneError = byId('phone-error');

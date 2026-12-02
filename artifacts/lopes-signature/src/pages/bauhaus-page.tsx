@@ -438,7 +438,7 @@ export default function BauhausPage({property}: {property?:any}) {
                 </button>
               </div>
             ) : (
-              <form onSubmit={submit}>
+              <form id="form_contato" onSubmit={submit}>
                 <input type="hidden" name="100bug_id_lanc" value={launchId("bauhaus")} />
                 <label htmlFor="bh-name">
                   Seu nome

@@ -262,7 +262,7 @@ export function HomeEditorial({
                 </button>
               </div>
             ) : (
-              <form onSubmit={submit} data-testid="form-home-contact">
+              <form id="form_contato" onSubmit={submit} data-testid="form-home-contact">
                 <h3>Fale com a Signature</h3>
                 <p>Preencha seus dados e conte um pouco sobre sua busca.</p>
                 <label htmlFor="home-contact-name">

@@ -80,7 +80,7 @@ export function PropertyCard({property,saved,onSave}: {property:Property;saved:b
 
 export function SearchBar({ onSearch, initial = '' }: { onSearch: (value: string) => void; initial?: string }) {
   const [value, setValue] = useState(initial);
-  return <form onSubmit={(event) => { event.preventDefault(); onSearch(value); }} className="flex flex-col gap-2 rounded-3xl border border-border bg-card p-2 md:flex-row md:items-center md:rounded-full" data-testid="form-search-properties">
+  return <form id="busca_imoveis" onSubmit={(event) => { event.preventDefault(); onSearch(value); }} className="flex flex-col gap-2 rounded-3xl border border-border bg-card p-2 md:flex-row md:items-center md:rounded-full" data-testid="form-search-properties">
     <div className="flex flex-1 items-center gap-3 px-4"><Search size={18} className="text-[#d4af37]" /><input value={value} onChange={(event) => setValue(event.target.value)} placeholder="Busque por cidade, bairro ou nome" className="h-12 w-full bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground" aria-label="Buscar imóveis" data-testid="input-search-properties" /></div>
     <select className="h-12 rounded-full border border-border bg-background px-4 text-xs text-foreground outline-none" aria-label="Selecionar região" data-testid="select-region"><option value="all">Todas as regiões</option><option>São Paulo</option><option>Bahia</option><option>Rio de Janeiro</option></select>
     <button type="button" onClick={() => onSearch(value)} className="flex h-12 items-center justify-center gap-2 rounded-full border border-[#d4af37]/30 px-5 text-xs text-[#e8c766] hover:bg-[#d4af37]/10" data-testid="button-open-filters"><SlidersHorizontal size={15} /> Filtros</button>

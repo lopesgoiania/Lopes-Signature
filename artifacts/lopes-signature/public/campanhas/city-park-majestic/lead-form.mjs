@@ -1,7 +1,7 @@
 import { submitCampaignLead } from '../lead-submit.mjs';
 import { createPhoneField } from './phone-field.mjs';
 
-const form = document.querySelector('#lead-form');
+const form = document.querySelector('#form_contato');
 const status = document.querySelector('#form-status');
 const submit = form.querySelector('button[type="submit"]');
 const name = form.elements.name;

@@ -103,7 +103,7 @@ export function CatalogSearch({
     }));
   return (
     <div>
-      <form
+      <form id="busca_catalogo"
         data-filters-open={open}
         onSubmit={(e) => {
           e.preventDefault();

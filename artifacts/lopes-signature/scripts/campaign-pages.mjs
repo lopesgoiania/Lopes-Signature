@@ -19,7 +19,7 @@ export async function campaignPages(root, dist, origin, footer) {
       .replace('</head>', '<link rel="stylesheet" href="/signature-footer.css"><script defer src="/signature-footer-year.js"></script></head>');
     const id = launchIds[propertyId];
     if (!id && leadMode !== 'general') throw new Error('Lançamento sem código 100Bug: ' + slug);
-    html = html.replace(/<form[^>]*id="lead-form"[^>]*>/, form => id ? form + '<input type="hidden" name="100bug_id_lanc" value="' + id + '">' : form)
+    html = html.replace(/<form[^>]*id="form_contato"[^>]*>/, form => id ? form + '<input type="hidden" name="100bug_id_lanc" value="' + id + '">' : form)
       .replace('</head>', '<script defer src="/signature-tracking.js"></script></head>');
     const title = html.match(/<title>(.*?)<\/title>/s)[1];
     const description = html.match(/<meta name="description" content="([^"]*)"/)[1];

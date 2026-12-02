@@ -7,7 +7,7 @@ const residences={308:{title:'308 m² · 4 suítes',image:'308',price:'R$ 6.001.
 const tabs=[...document.querySelectorAll('[role=tab]')];
 function choose(size){const data=residences[size];tabs.forEach(t=>{const active=t.dataset.size===String(size);t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1});const image=document.getElementById('plan-image');image.src=`assets/planta-${data.image}.webp`;image.alt=`Planta oficial: ${data.title}. Configuração ilustrativa a confirmar para a unidade.`;const link=document.getElementById('plan-open');link.href=image.src;link.setAttribute('aria-label',`Abrir planta ${data.title} em tamanho maior`);document.querySelector('#plan-panel h3').textContent=data.title;document.getElementById('price').textContent=data.price;document.getElementById('unit-label').textContent=data.unit;document.getElementById('plan-description').textContent=data.description;document.getElementById('plan-note').textContent=data.note;document.getElementById('interest').value=size;document.getElementById('plan-panel').setAttribute('aria-labelledby',`tab${size}`)}
 tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>choose(tab.dataset.size));tab.addEventListener('keydown',e=>{let next;if(e.key==='ArrowRight')next=(i+1)%tabs.length;if(e.key==='ArrowLeft')next=(i-1+tabs.length)%tabs.length;if(e.key==='Home')next=0;if(e.key==='End')next=tabs.length-1;if(next!==undefined){e.preventDefault();choose(tabs[next].dataset.size);tabs[next].focus()}})});
-const form=document.getElementById('lead-form');
+const form=document.getElementById('form_contato');
 const phone=document.getElementById('phone');
 const phoneError=document.getElementById('phone-error');
 const e164=document.getElementById('phone-e164');

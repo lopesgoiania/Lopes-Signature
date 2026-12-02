@@ -671,7 +671,7 @@ export function Presentation({
                 visita.
               </p>
             </div>
-            <form onSubmit={submit}>
+            <form id="form_contato" onSubmit={submit}>
                 <input type="hidden" name="100bug_id_lanc" value={launchId(p.id, p["100bug_id_lanc"])} />
               <label>
                 Seu nome

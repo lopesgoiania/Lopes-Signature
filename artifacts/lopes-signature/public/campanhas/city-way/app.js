@@ -6,7 +6,7 @@ const tabs=[...document.querySelectorAll('[role=tab]')];
 function choose(key){const plan=plans[key];tabs.forEach(t=>{const active=t.dataset.plan===key;t.setAttribute('aria-selected',String(active));t.tabIndex=active?0:-1});const img=document.getElementById('plan-image');img.src=`assets/plan-${key}.webp`;img.alt=`Planta: ${plan.title}`;document.getElementById('plan-full').href=img.src;document.getElementById('plan-title').textContent=plan.title;document.getElementById('plan-description').textContent=plan.description;document.getElementById('plan-panel').setAttribute('aria-labelledby',`tab-${key}`);document.getElementById('interest').value=key==='studio'?'Studio':key==='two-bed'?'2 quartos':key==='suites'?'2 suítes':'2 suítes com piscina'}
 tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>choose(tab.dataset.plan));tab.addEventListener('keydown',e=>{let n;if(e.key==='ArrowRight')n=(i+1)%tabs.length;if(e.key==='ArrowLeft')n=(i-1+tabs.length)%tabs.length;if(e.key==='Home')n=0;if(e.key==='End')n=tabs.length-1;if(n!==undefined){e.preventDefault();choose(tabs[n].dataset.plan);tabs[n].focus()}})});
 // International phone input is vendored locally: intl-tel-input 29.5.11 + libphonenumber.
-const form = document.getElementById('lead-form');
+const form = document.getElementById('form_contato');
 const phone = document.getElementById('phone');
 const internationalPhone = document.getElementById('phone-e164');
 const countryField = document.getElementById('phone-country');
