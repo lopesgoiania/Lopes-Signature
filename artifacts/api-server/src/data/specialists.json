@@ -20,26 +20,6 @@
     "listings": 0
   },
   {
-    "id": "marista-jackeline",
-    "name": "Jackeline",
-    "role": "Especialista - Marista Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "marista-keila",
-    "name": "Keila",
-    "role": "Especialista - Marista Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
     "id": "marista-jairo",
     "name": "Jairo",
     "role": "Especialista - Marista Signature",
@@ -60,16 +40,6 @@
     "listings": 0
   },
   {
-    "id": "marista-bruna",
-    "name": "Bruna",
-    "role": "Especialista - Marista Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
     "id": "marista-katharina",
     "name": "Katharina",
     "role": "Especialista - Marista Signature",
@@ -80,28 +50,8 @@
     "listings": 0
   },
   {
-    "id": "marista-divina",
-    "name": "Divina",
-    "role": "Especialista - Marista Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
     "id": "marista-savio",
     "name": "Sávio",
-    "role": "Especialista - Marista Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "marista-lyeghe",
-    "name": "Lyeghe",
     "role": "Especialista - Marista Signature",
     "credential": "Lopes Signature",
     "bio": "",
@@ -152,26 +102,6 @@
   {
     "id": "bueno-ludmilla-melo",
     "name": "Ludmilla Melo",
-    "role": "Especialista - Bueno Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "bueno-rafaela-assuncao",
-    "name": "Rafaela Assunção",
-    "role": "Especialista - Bueno Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "bueno-giulianna-fernandes",
-    "name": "Giulianna Fernandes",
     "role": "Especialista - Bueno Signature",
     "credential": "Lopes Signature",
     "bio": "",

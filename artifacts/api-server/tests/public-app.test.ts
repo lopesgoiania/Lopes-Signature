@@ -24,7 +24,7 @@ test("public API starts without legacy DATABASE_URL and keeps the deployment bou
     );
     const directory = await fetch(`${origin}/api/specialists`);
     assert.equal(directory.status, 200);
-    assert.equal((await directory.json()).length, 32);
+    assert.equal((await directory.json()).length, 25);
     for (const path of [
       "/api/crm",
       "/api/webhooks",
