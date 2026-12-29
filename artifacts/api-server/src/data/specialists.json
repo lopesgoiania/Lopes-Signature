@@ -60,89 +60,9 @@
     "listings": 0
   },
   {
-    "id": "bueno-renata-cardoso",
-    "name": "Renata Cardoso",
-    "role": "Especialista - Lopes Oeste",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "bueno-geislaine-teixeira",
-    "name": "Geislaine Teixeira",
-    "role": "Especialista - Lopes Oeste",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
     "id": "bueno-leandro-bender",
     "name": "Leandro Bender",
     "role": "Especialista - Lopes Oeste",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "bueno-michelle-sousa",
-    "name": "Michelle Sousa",
-    "role": "Especialista - Lopes Oeste",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "bueno-ludmilla-melo",
-    "name": "Ludmilla Melo",
-    "role": "Especialista - Lopes Oeste",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "bueno-camilo-lemes",
-    "name": "Camilo Lemes",
-    "role": "Especialista - Lopes Oeste",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "jardim-goias-ingrid",
-    "name": "Ingrid",
-    "role": "Especialista - Jardim Goiás Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "jardim-goias-dariane",
-    "name": "Dariane",
-    "role": "Especialista - Jardim Goiás Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "jardim-goias-sulamita",
-    "name": "Sulamita",
-    "role": "Especialista - Jardim Goiás Signature",
     "credential": "Lopes Signature",
     "bio": "",
     "image": "",
@@ -190,58 +110,8 @@
     "listings": 0
   },
   {
-    "id": "jardim-goias-hudson",
-    "name": "Hudson",
-    "role": "Especialista - Jardim Goiás Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
     "id": "jardim-goias-santino",
     "name": "Santino",
-    "role": "Especialista - Jardim Goiás Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "jardim-goias-anna-paula",
-    "name": "Anna Paula",
-    "role": "Especialista - Jardim Goiás Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "jardim-goias-simeia",
-    "name": "Simeia",
-    "role": "Especialista - Jardim Goiás Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "jardim-goias-kedy",
-    "name": "Kedy",
-    "role": "Especialista - Jardim Goiás Signature",
-    "credential": "Lopes Signature",
-    "bio": "",
-    "image": "",
-    "whatsapp": "",
-    "listings": 0
-  },
-  {
-    "id": "jardim-goias-ailton",
-    "name": "Ailton",
     "role": "Especialista - Jardim Goiás Signature",
     "credential": "Lopes Signature",
     "bio": "",
